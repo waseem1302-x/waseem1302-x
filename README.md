@@ -152,8 +152,6 @@ I document my journey and share knowledge on:
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=waseem1302-x&layout=compact&theme=default&cache_seconds=1800&count_private=true" height="165" alt="Top Languages" />
 </p>
 
-Note: these cards show public repository activity only. The public stats service cannot read private repositories, so `count_private=true` changes nothing on the public instance. To count private work too, the stats service must be deployed on your own Vercel instance with a GitHub token that has repo scope. That is why Python can look smaller than it is: much of my Python work, including The Next Scholar, lives in private repositories.
-
 ---
 
 ## 📬 Let's Connect
