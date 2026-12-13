@@ -152,6 +152,14 @@ AI can generate code for a demo. A system that survives reality needs engineerin
 </p>
 
 <p align="center">
+  <img src="https://gitshine.com/graph?username=waseem1302-x&theme=github-compact&hide_border=true" alt="Contribution Activity Graph" />
+</p>
+
+<p align="center">
+  <img src="https://gitshine.com/trophy?username=waseem1302-x&theme=flat&no-frame=true&column=6" alt="GitHub Trophies" />
+</p>
+
+<p align="center">
   <img src="https://ghchart.rshah.org/waseem1302-x" alt="Contribution Graph" />
 </p>
 
