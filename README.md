@@ -137,9 +137,9 @@ AI can generate code for a demo. A system that survives reality needs engineerin
 ## 🏆 Experience and Recognition
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="experience-timeline-v3-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="experience-timeline-v3-light.svg">
-  <img alt="Experience timeline" src="experience-timeline-v3-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="experience-timeline-v4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="experience-timeline-v4-light.svg">
+  <img alt="Experience timeline" src="experience-timeline-v4-light.svg">
 </picture>
 
 ---
