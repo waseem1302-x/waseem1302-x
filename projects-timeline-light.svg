@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="604" viewBox="0 0 480 604" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+<line x1="14" y1="21" x2="14" y2="471" stroke="#1f2328" stroke-width="2.5"/>
+<circle cx="14" cy="21" r="8" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<circle cx="14" cy="163" r="8" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<circle cx="14" cy="329" r="8" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<circle cx="14" cy="471" r="8" fill="#ffffff" stroke="#1f2328" stroke-width="2.5"/>
+<text x="40" y="26" font-size="17" fill="#1f2328"><tspan font-weight="bold">agent-tool-call-gate, live on PyPI:</tspan><tspan> stops AI</tspan></text>
+<text x="40" y="50" font-size="17" fill="#1f2328"><tspan>agents before they make unsafe tool calls. Allow,</tspan></text>
+<text x="40" y="74" font-size="17" fill="#1f2328"><tspan>deny, or ask a human. I attack my own library,</tspan></text>
+<text x="40" y="98" font-size="17" fill="#1f2328"><tspan>measure every fix, and document what still does</tspan></text>
+<text x="40" y="122" font-size="17" fill="#1f2328"><tspan>not work.</tspan></text>
+<text x="40" y="168" font-size="17" fill="#1f2328"><tspan font-weight="bold">The Next Scholar:</tspan><tspan> information is a commodity now,</tspan></text>
+<text x="40" y="192" font-size="17" fill="#1f2328"><tspan>winning is the real fight. Source-first matching</tspan></text>
+<text x="40" y="216" font-size="17" fill="#1f2328"><tspan>with hard eligibility rules, a citation-first</tspan></text>
+<text x="40" y="240" font-size="17" fill="#1f2328"><tspan>assistant that abstains without evidence, 21</tspan></text>
+<text x="40" y="264" font-size="17" fill="#1f2328"><tspan>scholarship families verified against official</tspan></text>
+<text x="40" y="288" font-size="17" fill="#1f2328"><tspan>pages.</tspan></text>
+<text x="40" y="334" font-size="17" fill="#1f2328"><tspan font-weight="bold">RAG Eval Harness:</tspan><tspan> measures retrieval, faithfulness</tspan></text>
+<text x="40" y="358" font-size="17" fill="#1f2328"><tspan>and abstention instead of demoing answers. Hybrid</tspan></text>
+<text x="40" y="382" font-size="17" fill="#1f2328"><tspan>BM25 and dense retrieval, chunking chosen by</tspan></text>
+<text x="40" y="406" font-size="17" fill="#1f2328"><tspan>ablation, a cross-encoder tested and honestly</tspan></text>
+<text x="40" y="430" font-size="17" fill="#1f2328"><tspan>rejected.</tspan></text>
+<text x="40" y="476" font-size="17" fill="#1f2328"><tspan font-weight="bold">Churn Scoring API + Drift Monitor:</tspan><tspan> champion model</tspan></text>
+<text x="40" y="500" font-size="17" fill="#1f2328"><tspan>chosen by a 27-configuration sweep, calibrated</tspan></text>
+<text x="40" y="524" font-size="17" fill="#1f2328"><tspan>probabilities served through FastAPI, drift</tspan></text>
+<text x="40" y="548" font-size="17" fill="#1f2328"><tspan>watched after deployment. Negative results</tspan></text>
+<text x="40" y="572" font-size="17" fill="#1f2328"><tspan>documented, not hidden.</tspan></text>
+</svg>

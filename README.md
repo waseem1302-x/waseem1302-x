@@ -31,25 +31,13 @@ Right now I am interning at Lanturn in Singapore, where my job is to figure out 
 
 ## 🚀 What I Have Built
 
-### [agent-tool-call-gate](https://github.com/waseem1302-x/agent-tool-call-gate), live on PyPI
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="projects-timeline-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="projects-timeline-light.svg">
+  <img alt="Projects timeline" src="projects-timeline-light.svg">
+</picture>
 
-AI agents can be talked into doing dangerous things. A poisoned document tells the agent to send money, delete files, or leak secrets, and the agent obeys. I built a deterministic gate that sits between the agent and its tools and checks every tool call before it runs: allow, deny, or ask a human.
-
-- Live on PyPI: `pip install agent-tool-call-gate`, with LangGraph and LangChain integrations
-- I attack my own library, measure every fix, and document what still does not work
-- Open source, contributions and PRs welcome, good first issues open
-
-### The Next Scholar
-
-Information is a commodity now. A scholarship opens and within hours, everyone knows. The real process starts after that: how to win it. That is the problem I am building for, because winning is the real fight, not finding. Source-first matching with hard eligibility rules, and a citation-first assistant that abstains when it has no evidence. 21 scholarship families verified one by one against official pages. FastAPI, PostgreSQL, React and TypeScript.
-
-### [RAG Eval Harness](https://github.com/waseem1302-x/production-rag-eval-harness)
-
-Most RAG demos break the moment they meet real documents. Instead of building another chatbot, I built the harness that measures one: retrieval quality, faithfulness, and abstention when the documents do not contain the answer. Hybrid BM25 and dense retrieval, chunking chosen by ablation, a cross-encoder tested and honestly rejected when it added latency without gain.
-
-### [Churn Scoring API + Drift Monitor](https://github.com/waseem1302-x/churn-scoring-api-drift-monitor)
-
-A churn model is only useful if it stays true after deployment. Champion model chosen by a 27-configuration sweep, calibrated probabilities served through FastAPI, and a drift monitor watching inputs and predictions for decay. One drift method failed honestly and is documented as a negative result.
+Repos: [agent-tool-call-gate](https://github.com/waseem1302-x/agent-tool-call-gate) · [RAG Eval Harness](https://github.com/waseem1302-x/production-rag-eval-harness) · [Churn Scoring API + Drift Monitor](https://github.com/waseem1302-x/churn-scoring-api-drift-monitor)
 
 ---
 
@@ -160,11 +148,7 @@ AI can generate code for a demo. A system that survives reality needs engineerin
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="contributions-2026-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="contributions-2026-light.svg">
-    <img alt="2026 Contribution Graph" src="contributions-2026-light.svg">
-  </picture>
+  <img src="https://ghchart.rshah.org/waseem1302-x" alt="Contribution Graph" />
 </p>
 
 <p align="center">
