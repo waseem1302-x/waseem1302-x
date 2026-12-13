@@ -152,11 +152,11 @@ AI can generate code for a demo. A system that survives reality needs engineerin
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=waseem1302-x&theme=github-compact&hide_border=true" alt="Contribution Activity Graph" />
+  <img src="https://ghchart.rshah.org/waseem1302-x" alt="Contribution Graph" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=waseem1302-x&theme=flat&no-frame=true&column=6" alt="GitHub Trophies" />
+  <img src="https://streak-stats.demolab.com/?user=waseem1302-x&theme=default&hide_border=false" alt="GitHub Streak" />
 </p>
 
 ---
