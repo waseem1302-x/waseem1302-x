@@ -160,7 +160,11 @@ AI can generate code for a demo. A system that survives reality needs engineerin
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/waseem1302-x" alt="Contribution Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="contributions-2026-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="contributions-2026-light.svg">
+    <img alt="2026 Contribution Graph" src="contributions-2026-light.svg">
+  </picture>
 </p>
 
 <p align="center">
