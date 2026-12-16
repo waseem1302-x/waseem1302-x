@@ -1,5 +1,5 @@
 <h1 align="center">Hey, I'm Waseem Mushtaq 👋</h1>
-<h3 align="center">I build backend AI systems in Python</h3>
+<h3 align="center">AI Engineering Intern at Lanturn, Singapore | RAG, LLM engineering and evaluation, agentic AI systems | YouTuber</h3>
 
 <p align="center">
   <a href="https://www.youtube.com/@Mr.WaseemMushtaq" target="_blank">
@@ -19,7 +19,7 @@
 
 I'm a final-year Computer Science student at Albukhary International University (AIU), Malaysia, graduating in March 2028, on a full scholarship. I came from Pakistan to Malaysia to study, and I build backend AI systems in Python: LLM applications, agents with guardrails, and the evaluation harnesses that measure whether they actually work.
 
-Right now I am interning at Lanturn in Singapore, where my job is to figure out what to automate for accountants and corporate secretaries, then build it. No fixed task list. Just ownership.
+AI Engineering Intern at Lanturn, Singapore.
 
 **What I do:**
 - Backend systems in Python with FastAPI, PostgreSQL and Docker
@@ -49,7 +49,7 @@ Contributing to Apache Airflow, pandas, scikit-learn and xarray. First external 
 
 ## ⚙️ How I Engineer
 
-AI can generate code for a demo. A system that survives reality needs engineering.
+AI can generate code for a demo. A system people rely on needs engineering.
 
 - Cost, latency, compute and scale are measured, not assumed
 - Fail closed. When the system is unsure, a human decides
@@ -166,9 +166,5 @@ AI can generate code for a demo. A system that survives reality needs engineerin
 ---
 
 <p align="center">
-  <i>"Not just code that works, systems that last."</i>
-</p>
-
-<p align="center">
-  <b>Remote now, in person from July 2027. Graduating March 2028.</b>
+  <b>Remote now, in person from 15 July 2027. Graduating March 2028.</b>
 </p>
